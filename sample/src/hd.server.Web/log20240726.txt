@@ -1,0 +1,70 @@
+2024-07-26 07:43:42.207 -05:00 [INF] Registered 2 endpoints in 3,345 milliseconds.
+2024-07-26 07:43:43.117 -05:00 [INF] No validators found in the system!
+2024-07-26 07:43:44.208 -05:00 [INF] Executed DbCommand (25ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-26 07:43:44.376 -05:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-26 07:43:44.376 -05:00 [INF] Hosting environment: Development
+2024-07-26 07:43:44.376 -05:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-26 07:43:44.419 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-26 07:43:45.356 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-26 07:43:45.358 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 944.0713ms
+2024-07-26 07:43:45.577 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 220.9433ms
+2024-07-26 07:43:45.617 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-26 07:43:45.617 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-26 07:43:45.617 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.css - null null
+2024-07-26 07:43:45.619 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui.css - null null
+2024-07-26 07:43:45.620 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui-bundle.js - null null
+2024-07-26 07:43:45.623 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13762 application/javascript; charset=utf-8 4.2805ms
+2024-07-26 07:43:45.623 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui-standalone-preset.js - null null
+2024-07-26 07:43:45.650 -05:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2024-07-26 07:43:45.650 -05:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2024-07-26 07:43:45.650 -05:00 [INF] Sending file. Request path: '/index.css'. Physical path: 'N/A'
+2024-07-26 07:43:45.655 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui.css - 200 151213 text/css 35.9507ms
+2024-07-26 07:43:45.661 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui-standalone-preset.js - 200 230642 text/javascript 38.0705ms
+2024-07-26 07:43:45.663 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.css - 200 218 text/css 33.4338ms
+2024-07-26 07:43:45.691 -05:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2024-07-26 07:43:45.738 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui-bundle.js - 200 1385018 text/javascript 118.3478ms
+2024-07-26 07:43:45.746 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 158.2882ms
+2024-07-26 07:43:46.190 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-26 07:43:46.221 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/favicon-32x32.png - null null
+2024-07-26 07:43:46.223 -05:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2024-07-26 07:43:46.223 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/favicon-32x32.png - 200 628 image/png 2.4157ms
+2024-07-26 07:43:46.282 -05:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-26 07:43:47.303 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 1114.1459ms
+2024-07-26 07:44:08.365 -05:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/transit - application/json 227
+2024-07-26 07:44:08.368 -05:00 [WRN] Failed to determine the https port for redirect.
+2024-07-26 07:44:08.372 -05:00 [INF] Executing endpoint 'HTTP: GET /transit'
+2024-07-26 07:44:08.467 -05:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-26 07:44:08.469 -05:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-26 07:44:08.855 -05:00 [INF] Received HTTP response headers after 384.4215ms - 200
+2024-07-26 07:44:08.856 -05:00 [INF] End processing HTTP request after 389.762ms - 200
+2024-07-26 07:44:08.880 -05:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-26 07:44:08.880 -05:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-26 07:44:13.086 -05:00 [INF] Received HTTP response headers after 4205.5811ms - 200
+2024-07-26 07:44:13.086 -05:00 [INF] End processing HTTP request after 4206.1867ms - 200
+2024-07-26 07:44:13.105 -05:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-26 07:44:13.105 -05:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-26 07:44:13.322 -05:00 [INF] Received HTTP response headers after 216.5422ms - 200
+2024-07-26 07:44:13.322 -05:00 [INF] End processing HTTP request after 217.0298ms - 200
+2024-07-26 07:44:13.616 -05:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-26 07:44:13.617 -05:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-26 07:44:13.819 -05:00 [INF] Received HTTP response headers after 202.1471ms - 200
+2024-07-26 07:44:13.819 -05:00 [INF] End processing HTTP request after 202.4828ms - 200
+2024-07-26 07:44:13.819 -05:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-26 07:44:13.819 -05:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-26 07:44:14.040 -05:00 [INF] Received HTTP response headers after 220.2984ms - 200
+2024-07-26 07:44:14.040 -05:00 [INF] End processing HTTP request after 220.5557ms - 200
+2024-07-26 07:44:14.068 -05:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-26 07:44:14.068 -05:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-26 07:44:14.271 -05:00 [INF] Received HTTP response headers after 202.726ms - 200
+2024-07-26 07:44:14.271 -05:00 [INF] End processing HTTP request after 203.0969ms - 200
+2024-07-26 07:44:14.271 -05:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-26 07:44:14.271 -05:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-26 07:44:14.521 -05:00 [INF] Received HTTP response headers after 249.9041ms - 200
+2024-07-26 07:44:14.522 -05:00 [INF] End processing HTTP request after 250.2659ms - 200
+2024-07-26 07:44:14.558 -05:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-26 07:44:14.558 -05:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-26 07:44:14.672 -05:00 [INF] Received HTTP response headers after 113.4744ms - 200
+2024-07-26 07:44:14.672 -05:00 [INF] End processing HTTP request after 113.8244ms - 200
+2024-07-26 07:45:39.086 -05:00 [INF] Executed endpoint 'HTTP: GET /transit'
+2024-07-26 07:45:39.089 -05:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/transit - 200 null application/json 90722.923ms

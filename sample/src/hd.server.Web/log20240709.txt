@@ -1,0 +1,1533 @@
+2024-07-09 00:03:14.755 -06:00 [INF] Registered 1 endpoints in 1,202 milliseconds.
+2024-07-09 00:03:14.905 -06:00 [INF] No validators found in the system!
+2024-07-09 00:03:15.524 -06:00 [INF] Executed DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 00:03:15.637 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 00:03:15.637 -06:00 [INF] Hosting environment: Development
+2024-07-09 00:03:15.637 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 00:03:15.678 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 00:03:15.851 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 00:03:15.851 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 176.1007ms
+2024-07-09 00:03:16.061 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 210.2796ms
+2024-07-09 00:03:16.142 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 00:03:16.142 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 00:03:16.147 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 4.2053ms
+2024-07-09 00:03:16.193 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 51.4428ms
+2024-07-09 00:03:16.283 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 00:03:16.299 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 00:03:16.772 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 489.8144ms
+2024-07-09 00:03:19.648 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 00:03:19.655 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 00:03:19.661 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 00:03:19.748 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:19.749 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:19.988 -06:00 [INF] Received HTTP response headers after 235.9064ms - 200
+2024-07-09 00:03:19.989 -06:00 [INF] End processing HTTP request after 244.6992ms - 200
+2024-07-09 00:03:20.008 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:20.008 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:20.469 -06:00 [INF] Received HTTP response headers after 461.1335ms - 200
+2024-07-09 00:03:20.470 -06:00 [INF] End processing HTTP request after 461.7834ms - 200
+2024-07-09 00:03:20.508 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:20.508 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:20.647 -06:00 [INF] Received HTTP response headers after 139.0449ms - 200
+2024-07-09 00:03:20.648 -06:00 [INF] End processing HTTP request after 139.7938ms - 200
+2024-07-09 00:03:20.793 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:20.793 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:20.927 -06:00 [INF] Received HTTP response headers after 133.633ms - 200
+2024-07-09 00:03:20.927 -06:00 [INF] End processing HTTP request after 134.179ms - 200
+2024-07-09 00:03:20.927 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:20.928 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:21.062 -06:00 [INF] Received HTTP response headers after 134.4011ms - 200
+2024-07-09 00:03:21.062 -06:00 [INF] End processing HTTP request after 134.7958ms - 200
+2024-07-09 00:03:21.094 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:21.094 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:21.231 -06:00 [INF] Received HTTP response headers after 136.5258ms - 200
+2024-07-09 00:03:21.231 -06:00 [INF] End processing HTTP request after 137.0261ms - 200
+2024-07-09 00:03:21.231 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:21.231 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:21.362 -06:00 [INF] Received HTTP response headers after 130.6603ms - 200
+2024-07-09 00:03:21.362 -06:00 [INF] End processing HTTP request after 131.0229ms - 200
+2024-07-09 00:03:21.393 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:21.393 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:21.445 -06:00 [INF] Received HTTP response headers after 51.9296ms - 200
+2024-07-09 00:03:21.445 -06:00 [INF] End processing HTTP request after 52.2763ms - 200
+2024-07-09 00:03:21.493 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 00:03:21.495 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 1847.1352ms
+2024-07-09 00:03:23.191 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 00:03:23.192 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 00:03:23.194 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:23.194 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:23.245 -06:00 [INF] Received HTTP response headers after 51.5177ms - 200
+2024-07-09 00:03:23.246 -06:00 [INF] End processing HTTP request after 51.8313ms - 200
+2024-07-09 00:03:23.246 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:23.246 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:23.385 -06:00 [INF] Received HTTP response headers after 139.5493ms - 200
+2024-07-09 00:03:23.386 -06:00 [INF] End processing HTTP request after 139.9818ms - 200
+2024-07-09 00:03:23.387 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:23.387 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:23.531 -06:00 [INF] Received HTTP response headers after 144.5815ms - 200
+2024-07-09 00:03:23.532 -06:00 [INF] End processing HTTP request after 145.2865ms - 200
+2024-07-09 00:03:23.582 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:23.582 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:23.713 -06:00 [INF] Received HTTP response headers after 131.0978ms - 200
+2024-07-09 00:03:23.713 -06:00 [INF] End processing HTTP request after 131.3952ms - 200
+2024-07-09 00:03:23.714 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:23.714 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:23.844 -06:00 [INF] Received HTTP response headers after 129.9797ms - 200
+2024-07-09 00:03:23.844 -06:00 [INF] End processing HTTP request after 130.2046ms - 200
+2024-07-09 00:03:23.863 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:23.863 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:23.993 -06:00 [INF] Received HTTP response headers after 130.0208ms - 200
+2024-07-09 00:03:23.993 -06:00 [INF] End processing HTTP request after 130.3554ms - 200
+2024-07-09 00:03:23.994 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:23.994 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:24.124 -06:00 [INF] Received HTTP response headers after 130.1789ms - 200
+2024-07-09 00:03:24.124 -06:00 [INF] End processing HTTP request after 130.4464ms - 200
+2024-07-09 00:03:24.135 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:24.135 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:24.182 -06:00 [INF] Received HTTP response headers after 46.9228ms - 200
+2024-07-09 00:03:24.182 -06:00 [INF] End processing HTTP request after 47.193ms - 200
+2024-07-09 00:03:24.195 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 00:03:24.195 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 1004.2216ms
+2024-07-09 00:03:25.662 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 00:03:25.663 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 00:03:25.663 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:25.663 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:25.780 -06:00 [INF] Received HTTP response headers after 116.2769ms - 200
+2024-07-09 00:03:25.780 -06:00 [INF] End processing HTTP request after 116.6745ms - 200
+2024-07-09 00:03:25.792 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:25.792 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:25.931 -06:00 [INF] Received HTTP response headers after 138.6839ms - 200
+2024-07-09 00:03:25.931 -06:00 [INF] End processing HTTP request after 139.1102ms - 200
+2024-07-09 00:03:25.932 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:25.932 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:26.067 -06:00 [INF] Received HTTP response headers after 134.4061ms - 200
+2024-07-09 00:03:26.067 -06:00 [INF] End processing HTTP request after 134.8258ms - 200
+2024-07-09 00:03:26.076 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:26.076 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:26.205 -06:00 [INF] Received HTTP response headers after 129.1851ms - 200
+2024-07-09 00:03:26.205 -06:00 [INF] End processing HTTP request after 129.5301ms - 200
+2024-07-09 00:03:26.206 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:26.206 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:26.337 -06:00 [INF] Received HTTP response headers after 130.3641ms - 200
+2024-07-09 00:03:26.337 -06:00 [INF] End processing HTTP request after 130.7876ms - 200
+2024-07-09 00:03:26.352 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:26.352 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:03:26.484 -06:00 [INF] Received HTTP response headers after 132.602ms - 200
+2024-07-09 00:03:26.485 -06:00 [INF] End processing HTTP request after 132.9262ms - 200
+2024-07-09 00:03:26.485 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:26.485 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:03:26.618 -06:00 [INF] Received HTTP response headers after 132.4411ms - 200
+2024-07-09 00:03:26.618 -06:00 [INF] End processing HTTP request after 132.7335ms - 200
+2024-07-09 00:03:26.631 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:26.631 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:03:26.700 -06:00 [INF] Received HTTP response headers after 68.7809ms - 200
+2024-07-09 00:03:26.700 -06:00 [INF] End processing HTTP request after 69.0562ms - 200
+2024-07-09 00:03:26.719 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 00:03:26.719 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 1056.9386ms
+2024-07-09 00:07:54.635 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 00:07:54.636 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 00:07:54.637 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:07:54.637 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:07:54.767 -06:00 [INF] Received HTTP response headers after 129.8388ms - 200
+2024-07-09 00:07:54.767 -06:00 [INF] End processing HTTP request after 130.1451ms - 200
+2024-07-09 00:07:54.767 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:07:54.767 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:07:55.271 -06:00 [INF] Received HTTP response headers after 503.5977ms - 200
+2024-07-09 00:07:55.271 -06:00 [INF] End processing HTTP request after 503.9526ms - 200
+2024-07-09 00:07:55.272 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:07:55.272 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:07:55.416 -06:00 [INF] Received HTTP response headers after 143.7243ms - 200
+2024-07-09 00:07:55.416 -06:00 [INF] End processing HTTP request after 144.5753ms - 200
+2024-07-09 00:07:55.440 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:07:55.440 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:07:55.579 -06:00 [INF] Received HTTP response headers after 138.6636ms - 200
+2024-07-09 00:07:55.579 -06:00 [INF] End processing HTTP request after 138.9794ms - 200
+2024-07-09 00:07:55.579 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:07:55.580 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:07:55.725 -06:00 [INF] Received HTTP response headers after 145.2015ms - 200
+2024-07-09 00:07:55.725 -06:00 [INF] End processing HTTP request after 145.956ms - 200
+2024-07-09 00:07:55.747 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:07:55.748 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:07:55.887 -06:00 [INF] Received HTTP response headers after 139.7058ms - 200
+2024-07-09 00:07:55.888 -06:00 [INF] End processing HTTP request after 140.072ms - 200
+2024-07-09 00:07:55.888 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:07:55.888 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:07:56.031 -06:00 [INF] Received HTTP response headers after 142.9243ms - 200
+2024-07-09 00:07:56.031 -06:00 [INF] End processing HTTP request after 143.2481ms - 200
+2024-07-09 00:07:56.041 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:07:56.041 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:07:56.095 -06:00 [INF] Received HTTP response headers after 54.8502ms - 200
+2024-07-09 00:07:56.096 -06:00 [INF] End processing HTTP request after 55.0704ms - 200
+2024-07-09 00:08:44.573 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 00:08:44.574 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 49938.6231ms
+2024-07-09 00:08:45.611 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 00:08:45.617 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 6.3646ms
+2024-07-09 00:08:45.639 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 00:08:45.640 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 1.1902ms
+2024-07-09 00:08:45.648 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 00:08:45.674 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 26.2404ms
+2024-07-09 00:08:45.772 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 00:08:45.773 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 1.1318ms
+2024-07-09 00:08:50.381 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 00:08:50.382 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 00:08:50.386 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:08:50.386 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:08:50.440 -06:00 [INF] Received HTTP response headers after 54.2507ms - 200
+2024-07-09 00:08:50.440 -06:00 [INF] End processing HTTP request after 54.4561ms - 200
+2024-07-09 00:08:50.445 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:08:50.445 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:08:51.147 -06:00 [INF] Received HTTP response headers after 702.015ms - 200
+2024-07-09 00:08:51.147 -06:00 [INF] End processing HTTP request after 702.2554ms - 200
+2024-07-09 00:08:51.152 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:08:51.152 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:08:51.303 -06:00 [INF] Received HTTP response headers after 151.4756ms - 200
+2024-07-09 00:08:51.303 -06:00 [INF] End processing HTTP request after 151.6703ms - 200
+2024-07-09 00:08:51.312 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:08:51.312 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:08:51.480 -06:00 [INF] Received HTTP response headers after 168.066ms - 200
+2024-07-09 00:08:51.480 -06:00 [INF] End processing HTTP request after 168.3143ms - 200
+2024-07-09 00:08:51.481 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:08:51.481 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:08:51.652 -06:00 [INF] Received HTTP response headers after 171.5972ms - 200
+2024-07-09 00:08:51.653 -06:00 [INF] End processing HTTP request after 171.8572ms - 200
+2024-07-09 00:08:51.658 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:08:51.658 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:08:51.821 -06:00 [INF] Received HTTP response headers after 162.576ms - 200
+2024-07-09 00:08:51.821 -06:00 [INF] End processing HTTP request after 162.7316ms - 200
+2024-07-09 00:08:51.821 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:08:51.821 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:08:51.993 -06:00 [INF] Received HTTP response headers after 172.299ms - 200
+2024-07-09 00:08:51.993 -06:00 [INF] End processing HTTP request after 172.431ms - 200
+2024-07-09 00:08:52.002 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:08:52.002 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:08:52.051 -06:00 [INF] Received HTTP response headers after 48.7665ms - 200
+2024-07-09 00:08:52.051 -06:00 [INF] End processing HTTP request after 48.9699ms - 200
+2024-07-09 00:11:27.970 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 00:11:27.971 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 157589.3449ms
+2024-07-09 00:11:28.963 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 00:11:28.972 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 8.7342ms
+2024-07-09 00:11:29.001 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 00:11:29.002 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 1.1176ms
+2024-07-09 00:11:29.020 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 00:11:29.044 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 24.1371ms
+2024-07-09 00:11:29.149 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 00:11:29.150 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 0.7526ms
+2024-07-09 00:11:33.616 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 00:11:33.616 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 00:11:33.619 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:11:33.619 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:11:33.759 -06:00 [INF] Received HTTP response headers after 140.3056ms - 200
+2024-07-09 00:11:33.759 -06:00 [INF] End processing HTTP request after 140.5631ms - 200
+2024-07-09 00:11:33.765 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:11:33.766 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:11:34.236 -06:00 [INF] Received HTTP response headers after 470.3675ms - 200
+2024-07-09 00:11:34.236 -06:00 [INF] End processing HTTP request after 470.7095ms - 200
+2024-07-09 00:11:34.245 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:11:34.245 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:11:34.388 -06:00 [INF] Received HTTP response headers after 143.434ms - 200
+2024-07-09 00:11:34.389 -06:00 [INF] End processing HTTP request after 143.8711ms - 200
+2024-07-09 00:11:34.412 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:11:34.412 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:11:34.547 -06:00 [INF] Received HTTP response headers after 135.1436ms - 200
+2024-07-09 00:11:34.548 -06:00 [INF] End processing HTTP request after 135.671ms - 200
+2024-07-09 00:11:34.548 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:11:34.549 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:11:34.686 -06:00 [INF] Received HTTP response headers after 137.6764ms - 200
+2024-07-09 00:11:34.686 -06:00 [INF] End processing HTTP request after 138.1625ms - 200
+2024-07-09 00:11:34.697 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:11:34.697 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:11:34.831 -06:00 [INF] Received HTTP response headers after 133.8829ms - 200
+2024-07-09 00:11:34.831 -06:00 [INF] End processing HTTP request after 134.3406ms - 200
+2024-07-09 00:11:34.832 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:11:34.832 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:11:34.983 -06:00 [INF] Received HTTP response headers after 151.7265ms - 200
+2024-07-09 00:11:34.984 -06:00 [INF] End processing HTTP request after 152.1312ms - 200
+2024-07-09 00:11:35.001 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:11:35.001 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:11:35.049 -06:00 [INF] Received HTTP response headers after 48.0628ms - 200
+2024-07-09 00:11:35.050 -06:00 [INF] End processing HTTP request after 48.3522ms - 200
+2024-07-09 00:11:52.988 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 00:11:52.988 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 19372.6976ms
+2024-07-09 00:12:00.402 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 00:12:00.403 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 00:12:00.403 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:12:00.403 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:12:00.445 -06:00 [INF] Received HTTP response headers after 42.1655ms - 200
+2024-07-09 00:12:00.445 -06:00 [INF] End processing HTTP request after 42.3375ms - 200
+2024-07-09 00:12:00.447 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:00.448 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:00.886 -06:00 [INF] Received HTTP response headers after 438.2152ms - 200
+2024-07-09 00:12:00.886 -06:00 [INF] End processing HTTP request after 438.355ms - 200
+2024-07-09 00:12:00.886 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:00.886 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:01.031 -06:00 [INF] Received HTTP response headers after 144.8809ms - 200
+2024-07-09 00:12:01.031 -06:00 [INF] End processing HTTP request after 145.1196ms - 200
+2024-07-09 00:12:01.049 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:01.049 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:01.187 -06:00 [INF] Received HTTP response headers after 137.2604ms - 200
+2024-07-09 00:12:01.187 -06:00 [INF] End processing HTTP request after 137.4594ms - 200
+2024-07-09 00:12:01.187 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:01.187 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:01.324 -06:00 [INF] Received HTTP response headers after 137.1125ms - 200
+2024-07-09 00:12:01.324 -06:00 [INF] End processing HTTP request after 137.2194ms - 200
+2024-07-09 00:12:01.329 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:01.329 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:01.465 -06:00 [INF] Received HTTP response headers after 135.8172ms - 200
+2024-07-09 00:12:01.465 -06:00 [INF] End processing HTTP request after 136.0423ms - 200
+2024-07-09 00:12:01.465 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:01.465 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:01.606 -06:00 [INF] Received HTTP response headers after 140.5972ms - 200
+2024-07-09 00:12:01.606 -06:00 [INF] End processing HTTP request after 140.7542ms - 200
+2024-07-09 00:12:01.612 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:12:01.612 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:12:01.660 -06:00 [INF] Received HTTP response headers after 47.9827ms - 200
+2024-07-09 00:12:01.660 -06:00 [INF] End processing HTTP request after 48.1781ms - 200
+2024-07-09 00:12:34.881 -06:00 [INF] Registered 1 endpoints in 2,652 milliseconds.
+2024-07-09 00:12:35.353 -06:00 [INF] No validators found in the system!
+2024-07-09 00:12:36.364 -06:00 [INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 00:12:36.601 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 00:12:36.602 -06:00 [INF] Hosting environment: Development
+2024-07-09 00:12:36.603 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 00:12:36.697 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 00:12:37.079 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 00:12:37.088 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 428.3467ms
+2024-07-09 00:12:37.491 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 412.0333ms
+2024-07-09 00:12:37.516 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 00:12:37.516 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 00:12:37.522 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 5.8166ms
+2024-07-09 00:12:37.613 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 96.6072ms
+2024-07-09 00:12:37.790 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 00:12:37.944 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 00:12:38.974 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 1184.1449ms
+2024-07-09 00:12:55.162 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 00:12:55.164 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 00:12:55.167 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 00:12:55.231 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:12:55.233 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:12:55.456 -06:00 [INF] Received HTTP response headers after 219.7303ms - 200
+2024-07-09 00:12:55.457 -06:00 [INF] End processing HTTP request after 228.5132ms - 200
+2024-07-09 00:12:55.481 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:55.482 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:55.947 -06:00 [INF] Received HTTP response headers after 465.7659ms - 200
+2024-07-09 00:12:55.948 -06:00 [INF] End processing HTTP request after 466.4334ms - 200
+2024-07-09 00:12:55.986 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:55.986 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:56.178 -06:00 [INF] Received HTTP response headers after 191.8305ms - 200
+2024-07-09 00:12:56.179 -06:00 [INF] End processing HTTP request after 192.3843ms - 200
+2024-07-09 00:12:56.447 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:56.447 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:56.590 -06:00 [INF] Received HTTP response headers after 142.3831ms - 200
+2024-07-09 00:12:56.590 -06:00 [INF] End processing HTTP request after 143.087ms - 200
+2024-07-09 00:12:56.592 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:56.592 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:56.733 -06:00 [INF] Received HTTP response headers after 140.8173ms - 200
+2024-07-09 00:12:56.734 -06:00 [INF] End processing HTTP request after 141.9513ms - 200
+2024-07-09 00:12:56.789 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:56.789 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 00:12:56.928 -06:00 [INF] Received HTTP response headers after 139.2469ms - 200
+2024-07-09 00:12:56.928 -06:00 [INF] End processing HTTP request after 139.7463ms - 200
+2024-07-09 00:12:56.929 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:56.929 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 00:12:57.067 -06:00 [INF] Received HTTP response headers after 138.2451ms - 200
+2024-07-09 00:12:57.067 -06:00 [INF] End processing HTTP request after 138.6154ms - 200
+2024-07-09 00:12:57.097 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:12:57.097 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 00:12:57.144 -06:00 [INF] Received HTTP response headers after 46.8914ms - 200
+2024-07-09 00:12:57.144 -06:00 [INF] End processing HTTP request after 47.3024ms - 200
+2024-07-09 00:14:15.210 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 00:14:15.212 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 80050.1084ms
+2024-07-09 14:45:59.601 -06:00 [INF] Registered 1 endpoints in 6,845 milliseconds.
+2024-07-09 14:46:00.921 -06:00 [INF] No validators found in the system!
+2024-07-09 14:46:03.000 -06:00 [INF] Executed DbCommand (46ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 14:46:03.223 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 14:46:03.223 -06:00 [INF] Hosting environment: Development
+2024-07-09 14:46:03.223 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 14:46:03.288 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 14:46:05.355 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 14:46:05.378 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 2094.338ms
+2024-07-09 14:46:05.693 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 338.1556ms
+2024-07-09 14:46:05.791 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 14:46:05.800 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 14:46:05.806 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 13.8442ms
+2024-07-09 14:46:05.973 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 173.2356ms
+2024-07-09 14:46:06.721 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 14:46:06.875 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 14:46:07.940 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 1219.0475ms
+2024-07-09 14:46:22.691 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 14:46:22.694 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 14:46:22.697 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 14:46:22.763 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 14:46:22.765 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 14:46:23.018 -06:00 [INF] Received HTTP response headers after 251.702ms - 200
+2024-07-09 14:46:23.019 -06:00 [INF] End processing HTTP request after 258.73ms - 200
+2024-07-09 14:46:23.035 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 14:46:23.035 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 14:46:23.633 -06:00 [INF] Received HTTP response headers after 597.7515ms - 200
+2024-07-09 14:46:23.633 -06:00 [INF] End processing HTTP request after 598.1392ms - 200
+2024-07-09 14:46:23.650 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 14:46:23.650 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 14:46:23.784 -06:00 [INF] Received HTTP response headers after 133.8292ms - 200
+2024-07-09 14:46:23.784 -06:00 [INF] End processing HTTP request after 134.2788ms - 200
+2024-07-09 14:46:24.160 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 14:46:24.160 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 14:46:24.306 -06:00 [INF] Received HTTP response headers after 145.6201ms - 200
+2024-07-09 14:46:24.307 -06:00 [INF] End processing HTTP request after 146.301ms - 200
+2024-07-09 14:46:24.307 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 14:46:24.307 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 14:46:24.439 -06:00 [INF] Received HTTP response headers after 131.6002ms - 200
+2024-07-09 14:46:24.439 -06:00 [INF] End processing HTTP request after 132.0913ms - 200
+2024-07-09 14:46:24.549 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 14:46:24.550 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 14:46:24.681 -06:00 [INF] Received HTTP response headers after 130.3006ms - 200
+2024-07-09 14:46:24.681 -06:00 [INF] End processing HTTP request after 131.8822ms - 200
+2024-07-09 14:46:24.681 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 14:46:24.682 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 14:46:24.815 -06:00 [INF] Received HTTP response headers after 132.9339ms - 200
+2024-07-09 14:46:24.815 -06:00 [INF] End processing HTTP request after 133.4289ms - 200
+2024-07-09 14:46:24.873 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 14:46:24.873 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 14:46:24.954 -06:00 [INF] Received HTTP response headers after 81.1004ms - 200
+2024-07-09 14:46:24.955 -06:00 [INF] End processing HTTP request after 81.845ms - 200
+2024-07-09 14:52:09.083 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 14:52:09.099 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 346406.5938ms
+2024-07-09 14:52:09.963 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 14:52:10.033 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 71.9904ms
+2024-07-09 14:52:10.151 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 14:52:10.175 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 14:52:10.194 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 18.291ms
+2024-07-09 14:52:10.255 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 103.9281ms
+2024-07-09 14:52:10.698 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 14:52:10.713 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 15.0293ms
+2024-07-09 15:10:48.877 -06:00 [INF] Registered 1 endpoints in 1,229 milliseconds.
+2024-07-09 15:10:49.105 -06:00 [INF] No validators found in the system!
+2024-07-09 15:10:49.867 -06:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 15:10:50.021 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 15:10:50.021 -06:00 [INF] Hosting environment: Development
+2024-07-09 15:10:50.021 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 15:10:50.068 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 15:10:50.344 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 15:10:50.345 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 282.0404ms
+2024-07-09 15:10:50.744 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 399.8867ms
+2024-07-09 15:10:50.804 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 15:10:50.808 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 15:10:50.816 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 7.0884ms
+2024-07-09 15:10:50.893 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 88.9977ms
+2024-07-09 15:10:51.604 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 15:10:51.624 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 15:10:52.441 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 837.4554ms
+2024-07-09 15:10:56.265 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 15:10:56.268 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 15:10:56.273 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:10:56.345 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:10:56.347 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:10:56.617 -06:00 [INF] Received HTTP response headers after 267.0624ms - 200
+2024-07-09 15:10:56.617 -06:00 [INF] End processing HTTP request after 275.1256ms - 200
+2024-07-09 15:10:56.636 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:10:56.636 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:10:57.118 -06:00 [INF] Received HTTP response headers after 481.8026ms - 200
+2024-07-09 15:10:57.118 -06:00 [INF] End processing HTTP request after 482.4664ms - 200
+2024-07-09 15:10:57.167 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:10:57.167 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:10:57.310 -06:00 [INF] Received HTTP response headers after 142.4058ms - 200
+2024-07-09 15:10:57.310 -06:00 [INF] End processing HTTP request after 142.8537ms - 200
+2024-07-09 15:10:57.438 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:10:57.438 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:10:57.572 -06:00 [INF] Received HTTP response headers after 133.5223ms - 200
+2024-07-09 15:10:57.572 -06:00 [INF] End processing HTTP request after 133.8909ms - 200
+2024-07-09 15:10:57.572 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:10:57.572 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:10:57.705 -06:00 [INF] Received HTTP response headers after 132.3532ms - 200
+2024-07-09 15:10:57.705 -06:00 [INF] End processing HTTP request after 132.798ms - 200
+2024-07-09 15:10:57.753 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:10:57.753 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:10:57.882 -06:00 [INF] Received HTTP response headers after 129.4637ms - 200
+2024-07-09 15:10:57.883 -06:00 [INF] End processing HTTP request after 129.9449ms - 200
+2024-07-09 15:10:57.883 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:10:57.883 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:10:58.016 -06:00 [INF] Received HTTP response headers after 132.433ms - 200
+2024-07-09 15:10:58.016 -06:00 [INF] End processing HTTP request after 132.9146ms - 200
+2024-07-09 15:10:58.059 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:10:58.059 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:10:58.135 -06:00 [INF] Received HTTP response headers after 75.5555ms - 200
+2024-07-09 15:10:58.135 -06:00 [INF] End processing HTTP request after 75.8823ms - 200
+2024-07-09 15:13:38.499 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:13:38.501 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 162235.3302ms
+2024-07-09 15:13:52.991 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 15:13:52.992 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:13:52.996 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:13:52.996 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:13:53.116 -06:00 [INF] Received HTTP response headers after 119.4515ms - 200
+2024-07-09 15:13:53.116 -06:00 [INF] End processing HTTP request after 119.946ms - 200
+2024-07-09 15:13:53.117 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:53.117 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:53.715 -06:00 [INF] Received HTTP response headers after 598.4403ms - 200
+2024-07-09 15:13:53.715 -06:00 [INF] End processing HTTP request after 598.8218ms - 200
+2024-07-09 15:13:53.716 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:53.716 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:53.855 -06:00 [INF] Received HTTP response headers after 139.5174ms - 200
+2024-07-09 15:13:53.856 -06:00 [INF] End processing HTTP request after 140.0785ms - 200
+2024-07-09 15:13:53.915 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:53.915 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:54.054 -06:00 [INF] Received HTTP response headers after 138.8563ms - 200
+2024-07-09 15:13:54.055 -06:00 [INF] End processing HTTP request after 139.3197ms - 200
+2024-07-09 15:13:54.055 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:54.056 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:54.189 -06:00 [INF] Received HTTP response headers after 132.9803ms - 200
+2024-07-09 15:13:54.189 -06:00 [INF] End processing HTTP request after 133.6507ms - 200
+2024-07-09 15:13:54.201 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:54.201 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:54.335 -06:00 [INF] Received HTTP response headers after 133.8262ms - 200
+2024-07-09 15:13:54.335 -06:00 [INF] End processing HTTP request after 134.1066ms - 200
+2024-07-09 15:13:54.335 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:54.335 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:54.474 -06:00 [INF] Received HTTP response headers after 138.1059ms - 200
+2024-07-09 15:13:54.474 -06:00 [INF] End processing HTTP request after 138.5417ms - 200
+2024-07-09 15:13:54.503 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:13:54.503 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:13:54.571 -06:00 [INF] Received HTTP response headers after 68.1292ms - 200
+2024-07-09 15:13:54.571 -06:00 [INF] End processing HTTP request after 68.4665ms - 200
+2024-07-09 15:13:54.589 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:13:54.589 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 1598.7686ms
+2024-07-09 15:13:57.821 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 15:13:57.822 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:13:57.822 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:13:57.822 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:13:57.910 -06:00 [INF] Received HTTP response headers after 88.0455ms - 200
+2024-07-09 15:13:57.910 -06:00 [INF] End processing HTTP request after 88.2863ms - 200
+2024-07-09 15:13:57.912 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:57.912 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:58.052 -06:00 [INF] Received HTTP response headers after 140.5011ms - 200
+2024-07-09 15:13:58.053 -06:00 [INF] End processing HTTP request after 141.0199ms - 200
+2024-07-09 15:13:58.053 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:58.053 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:58.188 -06:00 [INF] Received HTTP response headers after 134.2212ms - 200
+2024-07-09 15:13:58.188 -06:00 [INF] End processing HTTP request after 134.3972ms - 200
+2024-07-09 15:13:58.199 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:58.199 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:58.337 -06:00 [INF] Received HTTP response headers after 138.3028ms - 200
+2024-07-09 15:13:58.337 -06:00 [INF] End processing HTTP request after 138.5749ms - 200
+2024-07-09 15:13:58.338 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:58.338 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:58.472 -06:00 [INF] Received HTTP response headers after 133.6035ms - 200
+2024-07-09 15:13:58.472 -06:00 [INF] End processing HTTP request after 133.8209ms - 200
+2024-07-09 15:13:58.488 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:58.488 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:13:58.626 -06:00 [INF] Received HTTP response headers after 138.2897ms - 200
+2024-07-09 15:13:58.627 -06:00 [INF] End processing HTTP request after 138.6251ms - 200
+2024-07-09 15:13:58.627 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:58.627 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:13:58.763 -06:00 [INF] Received HTTP response headers after 135.6207ms - 200
+2024-07-09 15:13:58.763 -06:00 [INF] End processing HTTP request after 135.9464ms - 200
+2024-07-09 15:13:58.774 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:13:58.774 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:13:58.847 -06:00 [INF] Received HTTP response headers after 73.5271ms - 200
+2024-07-09 15:13:58.847 -06:00 [INF] End processing HTTP request after 73.7821ms - 200
+2024-07-09 15:13:58.864 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:13:58.864 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 1043.1084ms
+2024-07-09 15:14:01.384 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 15:14:01.384 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:14:01.386 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:14:01.386 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:14:01.457 -06:00 [INF] Received HTTP response headers after 70.8966ms - 200
+2024-07-09 15:14:01.457 -06:00 [INF] End processing HTTP request after 71.1001ms - 200
+2024-07-09 15:14:01.457 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:14:01.457 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:14:01.596 -06:00 [INF] Received HTTP response headers after 139.1334ms - 200
+2024-07-09 15:14:01.596 -06:00 [INF] End processing HTTP request after 139.3576ms - 200
+2024-07-09 15:14:01.597 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:14:01.597 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:14:01.739 -06:00 [INF] Received HTTP response headers after 142.0265ms - 200
+2024-07-09 15:14:01.739 -06:00 [INF] End processing HTTP request after 142.2119ms - 200
+2024-07-09 15:14:01.749 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:14:01.749 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:14:01.881 -06:00 [INF] Received HTTP response headers after 132.1376ms - 200
+2024-07-09 15:14:01.881 -06:00 [INF] End processing HTTP request after 132.6087ms - 200
+2024-07-09 15:14:01.882 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:14:01.882 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:14:02.017 -06:00 [INF] Received HTTP response headers after 135.1162ms - 200
+2024-07-09 15:14:02.017 -06:00 [INF] End processing HTTP request after 135.3293ms - 200
+2024-07-09 15:14:02.027 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:14:02.027 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:14:02.159 -06:00 [INF] Received HTTP response headers after 132.2348ms - 200
+2024-07-09 15:14:02.159 -06:00 [INF] End processing HTTP request after 132.5296ms - 200
+2024-07-09 15:14:02.160 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:14:02.160 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:14:02.295 -06:00 [INF] Received HTTP response headers after 134.6858ms - 200
+2024-07-09 15:14:02.295 -06:00 [INF] End processing HTTP request after 134.8952ms - 200
+2024-07-09 15:14:02.305 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:14:02.305 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:14:02.372 -06:00 [INF] Received HTTP response headers after 66.6063ms - 200
+2024-07-09 15:14:02.372 -06:00 [INF] End processing HTTP request after 66.8804ms - 200
+2024-07-09 15:14:02.394 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:14:02.395 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 1011.0398ms
+2024-07-09 15:33:36.142 -06:00 [INF] Registered 1 endpoints in 850 milliseconds.
+2024-07-09 15:33:36.331 -06:00 [INF] No validators found in the system!
+2024-07-09 15:33:36.952 -06:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 15:33:37.079 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 15:33:37.079 -06:00 [INF] Hosting environment: Development
+2024-07-09 15:33:37.079 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 15:33:37.129 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 15:33:37.525 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 15:33:37.530 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 407.9065ms
+2024-07-09 15:33:37.788 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 263.5912ms
+2024-07-09 15:33:37.820 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 15:33:37.847 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 15:33:37.851 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 3.2264ms
+2024-07-09 15:33:37.888 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 68.2769ms
+2024-07-09 15:33:37.983 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 15:33:38.017 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 15:33:38.601 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 617.7287ms
+2024-07-09 15:33:54.262 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 15:33:54.265 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 15:33:54.269 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:33:54.346 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:33:54.347 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:33:54.633 -06:00 [INF] Received HTTP response headers after 282.3544ms - 200
+2024-07-09 15:33:54.633 -06:00 [INF] End processing HTTP request after 290.9009ms - 200
+2024-07-09 15:33:54.658 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:33:54.658 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:33:55.136 -06:00 [INF] Received HTTP response headers after 477.3085ms - 200
+2024-07-09 15:33:55.136 -06:00 [INF] End processing HTTP request after 478.0945ms - 200
+2024-07-09 15:33:55.204 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:33:55.204 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:33:55.342 -06:00 [INF] Received HTTP response headers after 137.4109ms - 200
+2024-07-09 15:33:55.342 -06:00 [INF] End processing HTTP request after 138.4417ms - 200
+2024-07-09 15:33:55.475 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:33:55.475 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:33:55.608 -06:00 [INF] Received HTTP response headers after 132.137ms - 200
+2024-07-09 15:33:55.608 -06:00 [INF] End processing HTTP request after 132.8832ms - 200
+2024-07-09 15:33:55.609 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:33:55.610 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:33:55.747 -06:00 [INF] Received HTTP response headers after 136.8766ms - 200
+2024-07-09 15:33:55.747 -06:00 [INF] End processing HTTP request after 137.5815ms - 200
+2024-07-09 15:33:55.776 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:33:55.776 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:33:55.906 -06:00 [INF] Received HTTP response headers after 129.675ms - 200
+2024-07-09 15:33:55.906 -06:00 [INF] End processing HTTP request after 130.2726ms - 200
+2024-07-09 15:33:55.907 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:33:55.907 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:33:56.038 -06:00 [INF] Received HTTP response headers after 131.1011ms - 200
+2024-07-09 15:33:56.038 -06:00 [INF] End processing HTTP request after 131.6215ms - 200
+2024-07-09 15:33:56.075 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:33:56.075 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:33:56.140 -06:00 [INF] Received HTTP response headers after 64.7981ms - 200
+2024-07-09 15:33:56.140 -06:00 [INF] End processing HTTP request after 65.3094ms - 200
+2024-07-09 15:35:03.968 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:35:03.970 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 69707.9839ms
+2024-07-09 15:35:08.356 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 228
+2024-07-09 15:35:08.357 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:35:08.360 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:35:08.360 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:35:08.491 -06:00 [INF] Received HTTP response headers after 131.6033ms - 200
+2024-07-09 15:35:08.492 -06:00 [INF] End processing HTTP request after 131.9445ms - 200
+2024-07-09 15:35:08.492 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:08.492 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:08.945 -06:00 [INF] Received HTTP response headers after 452.8043ms - 200
+2024-07-09 15:35:08.945 -06:00 [INF] End processing HTTP request after 453.1578ms - 200
+2024-07-09 15:35:08.945 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:08.946 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:09.094 -06:00 [INF] Received HTTP response headers after 148.3461ms - 200
+2024-07-09 15:35:09.094 -06:00 [INF] End processing HTTP request after 148.7719ms - 200
+2024-07-09 15:35:09.130 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:09.130 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:09.270 -06:00 [INF] Received HTTP response headers after 140.638ms - 200
+2024-07-09 15:35:09.271 -06:00 [INF] End processing HTTP request after 140.9891ms - 200
+2024-07-09 15:35:09.271 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:09.271 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:09.410 -06:00 [INF] Received HTTP response headers after 139.1183ms - 200
+2024-07-09 15:35:09.410 -06:00 [INF] End processing HTTP request after 139.6043ms - 200
+2024-07-09 15:35:09.427 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:09.428 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:09.565 -06:00 [INF] Received HTTP response headers after 137.0359ms - 200
+2024-07-09 15:35:09.565 -06:00 [INF] End processing HTTP request after 137.3739ms - 200
+2024-07-09 15:35:09.565 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:09.565 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:09.703 -06:00 [INF] Received HTTP response headers after 138.2509ms - 200
+2024-07-09 15:35:09.704 -06:00 [INF] End processing HTTP request after 138.4695ms - 200
+2024-07-09 15:35:09.710 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:35:09.710 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:35:09.776 -06:00 [INF] Received HTTP response headers after 66.0717ms - 200
+2024-07-09 15:35:09.776 -06:00 [INF] End processing HTTP request after 66.2887ms - 200
+2024-07-09 15:35:25.732 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:35:25.733 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 17376.2977ms
+2024-07-09 15:35:37.114 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 15:35:37.114 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:35:37.115 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:35:37.115 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:35:37.215 -06:00 [INF] Received HTTP response headers after 100.0156ms - 200
+2024-07-09 15:35:37.215 -06:00 [INF] End processing HTTP request after 100.2769ms - 200
+2024-07-09 15:35:37.216 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:37.216 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:37.817 -06:00 [INF] Received HTTP response headers after 601.5165ms - 200
+2024-07-09 15:35:37.818 -06:00 [INF] End processing HTTP request after 601.7368ms - 200
+2024-07-09 15:35:37.818 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:37.818 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:37.970 -06:00 [INF] Received HTTP response headers after 150.9595ms - 200
+2024-07-09 15:35:37.970 -06:00 [INF] End processing HTTP request after 151.2823ms - 200
+2024-07-09 15:35:37.979 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:37.979 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:38.124 -06:00 [INF] Received HTTP response headers after 145.0945ms - 200
+2024-07-09 15:35:38.124 -06:00 [INF] End processing HTTP request after 145.4115ms - 200
+2024-07-09 15:35:38.125 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:38.125 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:38.268 -06:00 [INF] Received HTTP response headers after 143.1693ms - 200
+2024-07-09 15:35:38.268 -06:00 [INF] End processing HTTP request after 143.6827ms - 200
+2024-07-09 15:35:38.281 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:38.281 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:35:38.427 -06:00 [INF] Received HTTP response headers after 145.3606ms - 200
+2024-07-09 15:35:38.427 -06:00 [INF] End processing HTTP request after 145.723ms - 200
+2024-07-09 15:35:38.428 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:38.428 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:35:38.587 -06:00 [INF] Received HTTP response headers after 157.7847ms - 200
+2024-07-09 15:35:38.587 -06:00 [INF] End processing HTTP request after 158.6378ms - 200
+2024-07-09 15:35:38.593 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:35:38.593 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:35:38.707 -06:00 [INF] Received HTTP response headers after 113.871ms - 200
+2024-07-09 15:35:38.707 -06:00 [INF] End processing HTTP request after 114.2508ms - 200
+2024-07-09 15:40:23.334 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:40:23.338 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 286224.6017ms
+2024-07-09 15:40:26.735 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 15:40:26.735 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:40:26.736 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:40:26.736 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:40:26.876 -06:00 [INF] Received HTTP response headers after 140.4848ms - 200
+2024-07-09 15:40:26.877 -06:00 [INF] End processing HTTP request after 140.8184ms - 200
+2024-07-09 15:40:26.877 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:40:26.877 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:40:27.338 -06:00 [INF] Received HTTP response headers after 460.5191ms - 200
+2024-07-09 15:40:27.338 -06:00 [INF] End processing HTTP request after 460.7658ms - 200
+2024-07-09 15:40:27.338 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:40:27.338 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:40:27.471 -06:00 [INF] Received HTTP response headers after 132.6578ms - 200
+2024-07-09 15:40:27.471 -06:00 [INF] End processing HTTP request after 132.8616ms - 200
+2024-07-09 15:40:27.484 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:40:27.484 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:40:27.617 -06:00 [INF] Received HTTP response headers after 132.3531ms - 200
+2024-07-09 15:40:27.617 -06:00 [INF] End processing HTTP request after 132.5566ms - 200
+2024-07-09 15:40:27.617 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:40:27.617 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:40:27.750 -06:00 [INF] Received HTTP response headers after 132.266ms - 200
+2024-07-09 15:40:27.750 -06:00 [INF] End processing HTTP request after 132.5207ms - 200
+2024-07-09 15:40:27.759 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:40:27.759 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:40:27.897 -06:00 [INF] Received HTTP response headers after 137.8884ms - 200
+2024-07-09 15:40:27.897 -06:00 [INF] End processing HTTP request after 138.1233ms - 200
+2024-07-09 15:40:27.898 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:40:27.898 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:40:28.044 -06:00 [INF] Received HTTP response headers after 145.9652ms - 200
+2024-07-09 15:40:28.044 -06:00 [INF] End processing HTTP request after 146.1686ms - 200
+2024-07-09 15:40:28.052 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:40:28.052 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:40:28.098 -06:00 [INF] Received HTTP response headers after 46.1559ms - 200
+2024-07-09 15:40:28.099 -06:00 [INF] End processing HTTP request after 46.3782ms - 200
+2024-07-09 15:41:12.610 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:41:12.611 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 45876.3571ms
+2024-07-09 15:41:17.051 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 15:41:17.051 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:41:17.052 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:41:17.052 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:41:17.126 -06:00 [INF] Received HTTP response headers after 74.7114ms - 200
+2024-07-09 15:41:17.127 -06:00 [INF] End processing HTTP request after 75.028ms - 200
+2024-07-09 15:41:17.127 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:17.127 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:17.604 -06:00 [INF] Received HTTP response headers after 476.6953ms - 200
+2024-07-09 15:41:17.604 -06:00 [INF] End processing HTTP request after 476.9893ms - 200
+2024-07-09 15:41:17.604 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:17.604 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:17.742 -06:00 [INF] Received HTTP response headers after 137.4478ms - 200
+2024-07-09 15:41:17.742 -06:00 [INF] End processing HTTP request after 137.6089ms - 200
+2024-07-09 15:41:17.755 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:17.755 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:17.889 -06:00 [INF] Received HTTP response headers after 133.4804ms - 200
+2024-07-09 15:41:17.889 -06:00 [INF] End processing HTTP request after 133.6439ms - 200
+2024-07-09 15:41:17.889 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:17.889 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:18.026 -06:00 [INF] Received HTTP response headers after 136.5193ms - 200
+2024-07-09 15:41:18.026 -06:00 [INF] End processing HTTP request after 136.7378ms - 200
+2024-07-09 15:41:18.039 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:18.039 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:18.174 -06:00 [INF] Received HTTP response headers after 134.6527ms - 200
+2024-07-09 15:41:18.174 -06:00 [INF] End processing HTTP request after 134.9479ms - 200
+2024-07-09 15:41:18.175 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:18.175 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:18.310 -06:00 [INF] Received HTTP response headers after 135.4333ms - 200
+2024-07-09 15:41:18.311 -06:00 [INF] End processing HTTP request after 135.9748ms - 200
+2024-07-09 15:41:18.339 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:41:18.339 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:41:18.381 -06:00 [INF] Received HTTP response headers after 41.9537ms - 200
+2024-07-09 15:41:18.381 -06:00 [INF] End processing HTTP request after 42.1591ms - 200
+2024-07-09 15:41:18.404 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:41:18.404 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 1353.5517ms
+2024-07-09 15:41:32.536 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 15:41:32.537 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:41:32.537 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:41:32.537 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:41:32.591 -06:00 [INF] Received HTTP response headers after 53.4768ms - 200
+2024-07-09 15:41:32.591 -06:00 [INF] End processing HTTP request after 53.6745ms - 200
+2024-07-09 15:41:32.591 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:32.592 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:33.021 -06:00 [INF] Received HTTP response headers after 429.5783ms - 200
+2024-07-09 15:41:33.021 -06:00 [INF] End processing HTTP request after 429.8908ms - 200
+2024-07-09 15:41:33.022 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:33.022 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:33.159 -06:00 [INF] Received HTTP response headers after 136.7637ms - 200
+2024-07-09 15:41:33.159 -06:00 [INF] End processing HTTP request after 137.142ms - 200
+2024-07-09 15:41:33.183 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:33.183 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:33.316 -06:00 [INF] Received HTTP response headers after 132.9225ms - 200
+2024-07-09 15:41:33.316 -06:00 [INF] End processing HTTP request after 133.1709ms - 200
+2024-07-09 15:41:33.316 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:33.316 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:33.448 -06:00 [INF] Received HTTP response headers after 131.5738ms - 200
+2024-07-09 15:41:33.448 -06:00 [INF] End processing HTTP request after 131.8525ms - 200
+2024-07-09 15:41:33.461 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:33.461 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:41:33.593 -06:00 [INF] Received HTTP response headers after 131.7486ms - 200
+2024-07-09 15:41:33.593 -06:00 [INF] End processing HTTP request after 131.9543ms - 200
+2024-07-09 15:41:33.593 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:33.593 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:41:33.727 -06:00 [INF] Received HTTP response headers after 133.5297ms - 200
+2024-07-09 15:41:33.727 -06:00 [INF] End processing HTTP request after 133.7418ms - 200
+2024-07-09 15:41:33.741 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:41:33.741 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:41:33.823 -06:00 [INF] Received HTTP response headers after 81.1478ms - 200
+2024-07-09 15:41:33.823 -06:00 [INF] End processing HTTP request after 81.4302ms - 200
+2024-07-09 15:51:07.437 -06:00 [INF] Registered 1 endpoints in 1,324 milliseconds.
+2024-07-09 15:51:07.625 -06:00 [INF] No validators found in the system!
+2024-07-09 15:51:08.277 -06:00 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 15:51:08.396 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 15:51:08.396 -06:00 [INF] Hosting environment: Development
+2024-07-09 15:51:08.396 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 15:51:08.439 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 15:51:08.663 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 15:51:08.663 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 228.5227ms
+2024-07-09 15:51:08.891 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 228.1208ms
+2024-07-09 15:51:08.934 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 15:51:08.936 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 15:51:08.940 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 5.8599ms
+2024-07-09 15:51:08.981 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 45.2273ms
+2024-07-09 15:51:09.107 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 15:51:09.119 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 15:51:09.697 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 589.6479ms
+2024-07-09 15:51:12.056 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 15:51:12.060 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 15:51:12.064 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:51:12.145 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:51:12.147 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:51:12.426 -06:00 [INF] Received HTTP response headers after 276.2835ms - 200
+2024-07-09 15:51:12.426 -06:00 [INF] End processing HTTP request after 284.1093ms - 200
+2024-07-09 15:51:12.447 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:51:12.447 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:51:12.940 -06:00 [INF] Received HTTP response headers after 493.296ms - 200
+2024-07-09 15:51:12.941 -06:00 [INF] End processing HTTP request after 493.9096ms - 200
+2024-07-09 15:51:12.976 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:51:12.976 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:51:13.116 -06:00 [INF] Received HTTP response headers after 139.3605ms - 200
+2024-07-09 15:51:13.116 -06:00 [INF] End processing HTTP request after 139.7372ms - 200
+2024-07-09 15:51:13.245 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:51:13.246 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:51:13.388 -06:00 [INF] Received HTTP response headers after 142.4693ms - 200
+2024-07-09 15:51:13.388 -06:00 [INF] End processing HTTP request after 142.8817ms - 200
+2024-07-09 15:51:13.389 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:51:13.389 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:51:13.526 -06:00 [INF] Received HTTP response headers after 137.0591ms - 200
+2024-07-09 15:51:13.526 -06:00 [INF] End processing HTTP request after 137.4162ms - 200
+2024-07-09 15:51:13.551 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:51:13.551 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:51:13.687 -06:00 [INF] Received HTTP response headers after 135.7383ms - 200
+2024-07-09 15:51:13.687 -06:00 [INF] End processing HTTP request after 136.1138ms - 200
+2024-07-09 15:51:13.687 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:51:13.687 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:51:13.822 -06:00 [INF] Received HTTP response headers after 134.5666ms - 200
+2024-07-09 15:51:13.822 -06:00 [INF] End processing HTTP request after 134.9347ms - 200
+2024-07-09 15:51:13.860 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:51:13.860 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:51:13.974 -06:00 [INF] Received HTTP response headers after 114.1345ms - 200
+2024-07-09 15:51:13.975 -06:00 [INF] End processing HTTP request after 114.7489ms - 200
+2024-07-09 15:54:29.749 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:54:29.751 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 197694.8078ms
+2024-07-09 15:54:38.367 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 15:54:38.367 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 15:54:38.369 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:54:38.369 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 15:54:38.525 -06:00 [INF] Received HTTP response headers after 155.1702ms - 200
+2024-07-09 15:54:38.525 -06:00 [INF] End processing HTTP request after 155.5272ms - 200
+2024-07-09 15:54:38.525 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:54:38.525 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:54:39.009 -06:00 [INF] Received HTTP response headers after 483.5852ms - 200
+2024-07-09 15:54:39.009 -06:00 [INF] End processing HTTP request after 483.9216ms - 200
+2024-07-09 15:54:39.010 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:54:39.010 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:54:39.152 -06:00 [INF] Received HTTP response headers after 141.8841ms - 200
+2024-07-09 15:54:39.152 -06:00 [INF] End processing HTTP request after 142.4316ms - 200
+2024-07-09 15:54:39.208 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:54:39.208 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:54:39.354 -06:00 [INF] Received HTTP response headers after 146.258ms - 200
+2024-07-09 15:54:39.354 -06:00 [INF] End processing HTTP request after 146.6426ms - 200
+2024-07-09 15:54:39.355 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:54:39.355 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:54:39.495 -06:00 [INF] Received HTTP response headers after 139.9528ms - 200
+2024-07-09 15:54:39.495 -06:00 [INF] End processing HTTP request after 140.3426ms - 200
+2024-07-09 15:54:39.507 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:54:39.507 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 15:54:39.645 -06:00 [INF] Received HTTP response headers after 137.5945ms - 200
+2024-07-09 15:54:39.645 -06:00 [INF] End processing HTTP request after 137.9103ms - 200
+2024-07-09 15:54:39.645 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:54:39.645 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 15:54:39.789 -06:00 [INF] Received HTTP response headers after 143.2661ms - 200
+2024-07-09 15:54:39.789 -06:00 [INF] End processing HTTP request after 143.5718ms - 200
+2024-07-09 15:54:39.805 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:54:39.805 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 15:54:39.853 -06:00 [INF] Received HTTP response headers after 48.1701ms - 200
+2024-07-09 15:54:39.853 -06:00 [INF] End processing HTTP request after 48.4862ms - 200
+2024-07-09 15:56:36.544 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 15:56:36.546 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 118178.7425ms
+2024-07-09 17:15:10.747 -06:00 [INF] Registered 1 endpoints in 896 milliseconds.
+2024-07-09 17:15:10.910 -06:00 [INF] No validators found in the system!
+2024-07-09 17:15:11.589 -06:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 17:15:11.698 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 17:15:11.698 -06:00 [INF] Hosting environment: Development
+2024-07-09 17:15:11.698 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 17:15:11.745 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 17:15:11.973 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 17:15:11.988 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 240.9865ms
+2024-07-09 17:15:12.198 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 225.9191ms
+2024-07-09 17:15:12.218 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 17:15:12.220 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 17:15:12.222 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 3.255ms
+2024-07-09 17:15:12.269 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 49.319ms
+2024-07-09 17:15:12.353 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 17:15:12.376 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 17:15:12.964 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 611.424ms
+2024-07-09 17:15:27.905 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 17:15:27.907 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 17:15:27.911 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 17:15:27.967 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:15:27.968 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:15:28.233 -06:00 [INF] Received HTTP response headers after 262.7284ms - 200
+2024-07-09 17:15:28.233 -06:00 [INF] End processing HTTP request after 269.1646ms - 200
+2024-07-09 17:15:28.249 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:28.249 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:28.764 -06:00 [INF] Received HTTP response headers after 514.0212ms - 200
+2024-07-09 17:15:28.764 -06:00 [INF] End processing HTTP request after 514.5264ms - 200
+2024-07-09 17:15:28.781 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:28.781 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:28.926 -06:00 [INF] Received HTTP response headers after 144.8521ms - 200
+2024-07-09 17:15:28.926 -06:00 [INF] End processing HTTP request after 145.2765ms - 200
+2024-07-09 17:15:29.072 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:29.072 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:29.214 -06:00 [INF] Received HTTP response headers after 141.6756ms - 200
+2024-07-09 17:15:29.214 -06:00 [INF] End processing HTTP request after 142.1008ms - 200
+2024-07-09 17:15:29.214 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:29.214 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:29.356 -06:00 [INF] Received HTTP response headers after 141.5629ms - 200
+2024-07-09 17:15:29.356 -06:00 [INF] End processing HTTP request after 141.8982ms - 200
+2024-07-09 17:15:29.382 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:29.382 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:29.521 -06:00 [INF] Received HTTP response headers after 138.6499ms - 200
+2024-07-09 17:15:29.521 -06:00 [INF] End processing HTTP request after 139.1015ms - 200
+2024-07-09 17:15:29.522 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:29.522 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:29.661 -06:00 [INF] Received HTTP response headers after 139.503ms - 200
+2024-07-09 17:15:29.661 -06:00 [INF] End processing HTTP request after 139.8032ms - 200
+2024-07-09 17:15:29.687 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:15:29.687 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:15:29.779 -06:00 [INF] Received HTTP response headers after 92.3094ms - 200
+2024-07-09 17:15:29.779 -06:00 [INF] End processing HTTP request after 92.7267ms - 200
+2024-07-09 17:15:29.846 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 17:15:29.848 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 1942.9563ms
+2024-07-09 17:15:33.894 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 17:15:33.895 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 17:15:33.897 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:15:33.897 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:15:33.971 -06:00 [INF] Received HTTP response headers after 73.1675ms - 200
+2024-07-09 17:15:33.971 -06:00 [INF] End processing HTTP request after 73.5163ms - 200
+2024-07-09 17:15:33.971 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:33.971 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:34.122 -06:00 [INF] Received HTTP response headers after 150.5805ms - 200
+2024-07-09 17:15:34.122 -06:00 [INF] End processing HTTP request after 150.9142ms - 200
+2024-07-09 17:15:34.123 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:34.123 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:34.269 -06:00 [INF] Received HTTP response headers after 146.3958ms - 200
+2024-07-09 17:15:34.269 -06:00 [INF] End processing HTTP request after 146.7536ms - 200
+2024-07-09 17:15:34.311 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:34.311 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:34.450 -06:00 [INF] Received HTTP response headers after 138.5574ms - 200
+2024-07-09 17:15:34.450 -06:00 [INF] End processing HTTP request after 138.8565ms - 200
+2024-07-09 17:15:34.450 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:34.451 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:34.591 -06:00 [INF] Received HTTP response headers after 140.3479ms - 200
+2024-07-09 17:15:34.591 -06:00 [INF] End processing HTTP request after 140.664ms - 200
+2024-07-09 17:15:34.615 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:34.615 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:15:34.754 -06:00 [INF] Received HTTP response headers after 139.0681ms - 200
+2024-07-09 17:15:34.754 -06:00 [INF] End processing HTTP request after 139.3014ms - 200
+2024-07-09 17:15:34.754 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:34.754 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:15:34.892 -06:00 [INF] Received HTTP response headers after 138.0365ms - 200
+2024-07-09 17:15:34.892 -06:00 [INF] End processing HTTP request after 138.256ms - 200
+2024-07-09 17:15:34.900 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:15:34.900 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:15:34.968 -06:00 [INF] Received HTTP response headers after 67.2361ms - 200
+2024-07-09 17:15:34.968 -06:00 [INF] End processing HTTP request after 67.4498ms - 200
+2024-07-09 17:15:34.978 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 17:15:34.979 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 1084.9077ms
+2024-07-09 17:16:20.845 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 17:16:20.845 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 17:16:20.846 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:16:20.846 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:16:20.909 -06:00 [INF] Received HTTP response headers after 63.0991ms - 200
+2024-07-09 17:16:20.909 -06:00 [INF] End processing HTTP request after 63.322ms - 200
+2024-07-09 17:16:20.912 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:16:20.912 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:16:21.483 -06:00 [INF] Received HTTP response headers after 571.2155ms - 200
+2024-07-09 17:16:21.483 -06:00 [INF] End processing HTTP request after 571.5515ms - 200
+2024-07-09 17:16:21.484 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:16:21.485 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:16:21.627 -06:00 [INF] Received HTTP response headers after 142.6625ms - 200
+2024-07-09 17:16:21.627 -06:00 [INF] End processing HTTP request after 142.936ms - 200
+2024-07-09 17:16:21.633 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:16:21.633 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:16:21.784 -06:00 [INF] Received HTTP response headers after 151.5409ms - 200
+2024-07-09 17:16:21.784 -06:00 [INF] End processing HTTP request after 151.7332ms - 200
+2024-07-09 17:16:21.785 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:16:21.785 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:16:21.951 -06:00 [INF] Received HTTP response headers after 165.5221ms - 200
+2024-07-09 17:16:21.951 -06:00 [INF] End processing HTTP request after 165.9051ms - 200
+2024-07-09 17:16:21.958 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:16:21.958 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:16:22.106 -06:00 [INF] Received HTTP response headers after 148.3832ms - 200
+2024-07-09 17:16:22.107 -06:00 [INF] End processing HTTP request after 148.5853ms - 200
+2024-07-09 17:16:22.107 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:16:22.107 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:16:22.249 -06:00 [INF] Received HTTP response headers after 141.6444ms - 200
+2024-07-09 17:16:22.249 -06:00 [INF] End processing HTTP request after 141.8444ms - 200
+2024-07-09 17:16:22.254 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:16:22.255 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:16:22.324 -06:00 [INF] Received HTTP response headers after 69.1763ms - 200
+2024-07-09 17:16:22.324 -06:00 [INF] End processing HTTP request after 69.3559ms - 200
+2024-07-09 17:16:59.369 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 17:16:59.369 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 38524.9821ms
+2024-07-09 17:17:37.730 -06:00 [INF] Registered 1 endpoints in 1,580 milliseconds.
+2024-07-09 17:17:37.992 -06:00 [INF] No validators found in the system!
+2024-07-09 17:17:39.071 -06:00 [INF] Executed DbCommand (57ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 17:17:39.305 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 17:17:39.305 -06:00 [INF] Hosting environment: Development
+2024-07-09 17:17:39.305 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 17:17:39.381 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 17:17:39.784 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 17:17:39.789 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 419.8762ms
+2024-07-09 17:17:40.239 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 454.74ms
+2024-07-09 17:17:40.309 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 17:17:40.315 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 17:17:40.316 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 7.0047ms
+2024-07-09 17:17:40.434 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 118.0531ms
+2024-07-09 17:17:40.802 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 17:17:40.829 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 17:17:41.421 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 17:17:41.427 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 17:17:41.431 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 17:17:41.533 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:17:41.535 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:17:41.748 -06:00 [INF] Received HTTP response headers after 209.5807ms - 200
+2024-07-09 17:17:41.749 -06:00 [INF] End processing HTTP request after 219.5841ms - 200
+2024-07-09 17:17:41.777 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:17:41.778 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:17:41.943 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 1141.4123ms
+2024-07-09 17:17:42.262 -06:00 [INF] Received HTTP response headers after 484.6296ms - 200
+2024-07-09 17:17:42.262 -06:00 [INF] End processing HTTP request after 485.0892ms - 200
+2024-07-09 17:17:42.288 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:17:42.289 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:17:42.430 -06:00 [INF] Received HTTP response headers after 141.8208ms - 200
+2024-07-09 17:17:42.431 -06:00 [INF] End processing HTTP request after 142.4132ms - 200
+2024-07-09 17:17:42.590 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:17:42.590 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:17:42.730 -06:00 [INF] Received HTTP response headers after 139.9473ms - 200
+2024-07-09 17:17:42.730 -06:00 [INF] End processing HTTP request after 140.5129ms - 200
+2024-07-09 17:17:42.731 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:17:42.731 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:17:42.871 -06:00 [INF] Received HTTP response headers after 139.549ms - 200
+2024-07-09 17:17:42.871 -06:00 [INF] End processing HTTP request after 140.1012ms - 200
+2024-07-09 17:17:42.900 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:17:42.900 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:17:43.041 -06:00 [INF] Received HTTP response headers after 140.8452ms - 200
+2024-07-09 17:17:43.041 -06:00 [INF] End processing HTTP request after 141.3847ms - 200
+2024-07-09 17:17:43.042 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:17:43.042 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:17:43.176 -06:00 [INF] Received HTTP response headers after 133.7568ms - 200
+2024-07-09 17:17:43.176 -06:00 [INF] End processing HTTP request after 134.328ms - 200
+2024-07-09 17:17:43.206 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:17:43.206 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:17:43.254 -06:00 [INF] Received HTTP response headers after 47.9654ms - 200
+2024-07-09 17:17:43.254 -06:00 [INF] End processing HTTP request after 48.3544ms - 200
+2024-07-09 17:20:54.328 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 17:20:54.334 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 192913.2125ms
+2024-07-09 17:31:12.992 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 17:31:13.034 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 17:31:13.126 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:31:13.127 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:31:13.352 -06:00 [INF] Received HTTP response headers after 224.9779ms - 200
+2024-07-09 17:31:13.353 -06:00 [INF] End processing HTTP request after 227.5846ms - 200
+2024-07-09 17:31:13.358 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:31:13.358 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:31:13.840 -06:00 [INF] Received HTTP response headers after 482.1825ms - 200
+2024-07-09 17:31:13.840 -06:00 [INF] End processing HTTP request after 482.7329ms - 200
+2024-07-09 17:31:13.845 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:31:13.845 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:31:13.998 -06:00 [INF] Received HTTP response headers after 153.2376ms - 200
+2024-07-09 17:31:13.998 -06:00 [INF] End processing HTTP request after 153.5799ms - 200
+2024-07-09 17:31:14.054 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:31:14.054 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:31:14.206 -06:00 [INF] Received HTTP response headers after 151.8087ms - 200
+2024-07-09 17:31:14.207 -06:00 [INF] End processing HTTP request after 152.457ms - 200
+2024-07-09 17:31:14.207 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:31:14.207 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:31:14.349 -06:00 [INF] Received HTTP response headers after 142.3338ms - 200
+2024-07-09 17:31:14.350 -06:00 [INF] End processing HTTP request after 142.5366ms - 200
+2024-07-09 17:31:14.379 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:31:14.379 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:31:14.512 -06:00 [INF] Received HTTP response headers after 133.4436ms - 200
+2024-07-09 17:31:14.513 -06:00 [INF] End processing HTTP request after 133.7232ms - 200
+2024-07-09 17:31:14.513 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:31:14.513 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:31:14.646 -06:00 [INF] Received HTTP response headers after 133.2768ms - 200
+2024-07-09 17:31:14.646 -06:00 [INF] End processing HTTP request after 133.5913ms - 200
+2024-07-09 17:31:14.660 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:31:14.660 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:31:14.785 -06:00 [INF] Received HTTP response headers after 125.1957ms - 200
+2024-07-09 17:31:14.786 -06:00 [INF] End processing HTTP request after 125.654ms - 200
+2024-07-09 17:40:30.002 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 17:40:30.083 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 557073.0009ms
+2024-07-09 17:40:31.195 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 17:40:31.355 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 168.2261ms
+2024-07-09 17:40:31.542 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 17:40:31.586 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 17:40:31.870 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 285.1259ms
+2024-07-09 17:40:31.926 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 384.0998ms
+2024-07-09 17:40:32.778 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 17:40:32.793 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 16.3319ms
+2024-07-09 17:40:36.461 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 17:40:36.465 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 17:40:36.495 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:40:36.495 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:40:36.663 -06:00 [INF] Received HTTP response headers after 168.3623ms - 200
+2024-07-09 17:40:36.663 -06:00 [INF] End processing HTTP request after 168.9619ms - 200
+2024-07-09 17:40:36.675 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:40:36.675 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:40:37.202 -06:00 [INF] Received HTTP response headers after 527.0837ms - 200
+2024-07-09 17:40:37.202 -06:00 [INF] End processing HTTP request after 527.4173ms - 200
+2024-07-09 17:40:37.213 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:40:37.213 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:40:37.352 -06:00 [INF] Received HTTP response headers after 139.0132ms - 200
+2024-07-09 17:40:37.352 -06:00 [INF] End processing HTTP request after 139.3491ms - 200
+2024-07-09 17:40:37.374 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:40:37.374 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:40:37.523 -06:00 [INF] Received HTTP response headers after 148.2989ms - 200
+2024-07-09 17:40:37.523 -06:00 [INF] End processing HTTP request after 148.5705ms - 200
+2024-07-09 17:40:37.524 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:40:37.524 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:40:37.662 -06:00 [INF] Received HTTP response headers after 138.2247ms - 200
+2024-07-09 17:40:37.662 -06:00 [INF] End processing HTTP request after 138.4903ms - 200
+2024-07-09 17:40:37.677 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:40:37.677 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:40:37.809 -06:00 [INF] Received HTTP response headers after 131.8912ms - 200
+2024-07-09 17:40:37.809 -06:00 [INF] End processing HTTP request after 132.1626ms - 200
+2024-07-09 17:40:37.810 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:40:37.810 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:40:37.941 -06:00 [INF] Received HTTP response headers after 131.4805ms - 200
+2024-07-09 17:40:37.941 -06:00 [INF] End processing HTTP request after 131.7568ms - 200
+2024-07-09 17:40:37.953 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:40:37.953 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:40:38.020 -06:00 [INF] Received HTTP response headers after 67.0173ms - 200
+2024-07-09 17:40:38.020 -06:00 [INF] End processing HTTP request after 67.2802ms - 200
+2024-07-09 17:46:22.374 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 17:46:22.376 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 345915.0083ms
+2024-07-09 17:48:15.088 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - application/json 227
+2024-07-09 17:48:15.088 -06:00 [INF] Executing endpoint 'HTTP: POST /human'
+2024-07-09 17:48:15.089 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:48:15.089 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 17:48:15.302 -06:00 [INF] Received HTTP response headers after 213.5714ms - 200
+2024-07-09 17:48:15.302 -06:00 [INF] End processing HTTP request after 213.7623ms - 200
+2024-07-09 17:48:15.303 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:48:15.303 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:48:15.779 -06:00 [INF] Received HTTP response headers after 476.192ms - 200
+2024-07-09 17:48:15.779 -06:00 [INF] End processing HTTP request after 476.5415ms - 200
+2024-07-09 17:48:15.780 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:48:15.780 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:48:15.930 -06:00 [INF] Received HTTP response headers after 149.8662ms - 200
+2024-07-09 17:48:15.930 -06:00 [INF] End processing HTTP request after 150.2592ms - 200
+2024-07-09 17:48:15.936 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:48:15.936 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:48:16.083 -06:00 [INF] Received HTTP response headers after 146.2894ms - 200
+2024-07-09 17:48:16.083 -06:00 [INF] End processing HTTP request after 146.5176ms - 200
+2024-07-09 17:48:16.083 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:48:16.083 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:48:16.233 -06:00 [INF] Received HTTP response headers after 149.5847ms - 200
+2024-07-09 17:48:16.233 -06:00 [INF] End processing HTTP request after 149.7505ms - 200
+2024-07-09 17:48:16.239 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:48:16.239 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 17:48:16.383 -06:00 [INF] Received HTTP response headers after 143.85ms - 200
+2024-07-09 17:48:16.383 -06:00 [INF] End processing HTTP request after 144.1208ms - 200
+2024-07-09 17:48:16.384 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:48:16.384 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 17:48:16.526 -06:00 [INF] Received HTTP response headers after 142.2852ms - 200
+2024-07-09 17:48:16.526 -06:00 [INF] End processing HTTP request after 142.6325ms - 200
+2024-07-09 17:48:16.545 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:48:16.545 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 17:48:16.667 -06:00 [INF] Received HTTP response headers after 121.6111ms - 200
+2024-07-09 17:48:16.667 -06:00 [INF] End processing HTTP request after 122.036ms - 200
+2024-07-09 17:48:16.696 -06:00 [INF] Executed endpoint 'HTTP: POST /human'
+2024-07-09 17:48:16.697 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 200 null application/json 1609.2677ms
+2024-07-09 18:03:01.790 -06:00 [INF] Registered 1 endpoints in 1,548 milliseconds.
+2024-07-09 18:03:02.109 -06:00 [INF] No validators found in the system!
+2024-07-09 18:03:03.293 -06:00 [INF] Executed DbCommand (32ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 18:03:03.511 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 18:03:03.512 -06:00 [INF] Hosting environment: Development
+2024-07-09 18:03:03.512 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 18:03:03.593 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 18:03:04.021 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 18:03:04.036 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 455.8162ms
+2024-07-09 18:03:04.504 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 481.9001ms
+2024-07-09 18:03:04.540 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 18:03:04.540 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 18:03:04.572 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 31.0192ms
+2024-07-09 18:03:04.710 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 169.7077ms
+2024-07-09 18:03:04.883 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 18:03:04.918 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 18:03:05.906 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 1023.3703ms
+2024-07-09 18:20:23.943 -06:00 [INF] Registered 2 endpoints in 5,096 milliseconds.
+2024-07-09 18:20:24.756 -06:00 [INF] No validators found in the system!
+2024-07-09 18:20:26.435 -06:00 [INF] Executed DbCommand (36ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 18:20:26.766 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 18:20:26.766 -06:00 [INF] Hosting environment: Development
+2024-07-09 18:20:26.767 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 18:20:26.874 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 18:20:26.874 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/transit - application/json 227
+2024-07-09 18:20:27.208 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 18:20:27.306 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/transit - 404 null null 462.9221ms
+2024-07-09 18:20:27.315 -06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:57678/transit, Response status code: 404
+2024-07-09 18:20:27.410 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 568.1163ms
+2024-07-09 18:20:27.437 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 18:20:28.137 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 699.6515ms
+2024-07-09 18:20:28.430 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 18:20:28.455 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 18:20:28.459 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 28.6935ms
+2024-07-09 18:20:29.375 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 919.0414ms
+2024-07-09 18:20:29.376 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 18:20:29.393 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 18:20:30.462 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 1086.4093ms
+2024-07-09 18:20:34.962 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/transit - application/json 227
+2024-07-09 18:20:34.990 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/transit - 404 null null 27.9644ms
+2024-07-09 18:20:34.991 -06:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:57678/transit, Response status code: 404
+2024-07-09 18:21:01.328 -06:00 [INF] Registered 2 endpoints in 1,401 milliseconds.
+2024-07-09 18:21:02.000 -06:00 [INF] No validators found in the system!
+2024-07-09 18:21:05.626 -06:00 [INF] Executed DbCommand (73ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 18:21:05.942 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 18:21:05.942 -06:00 [INF] Hosting environment: Development
+2024-07-09 18:21:05.943 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 18:21:06.035 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 18:21:06.592 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 18:21:06.623 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 595.8812ms
+2024-07-09 18:21:07.326 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 734.6444ms
+2024-07-09 18:21:07.368 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 18:21:07.373 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 18:21:07.379 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 8.9843ms
+2024-07-09 18:21:07.498 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 125.379ms
+2024-07-09 18:21:07.691 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 18:21:07.730 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 18:21:08.655 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 964.0087ms
+2024-07-09 18:21:11.974 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/transit - application/json 227
+2024-07-09 18:21:11.978 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 18:21:11.985 -06:00 [INF] Executing endpoint 'HTTP: GET /transit'
+2024-07-09 18:21:12.091 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 18:21:12.093 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 18:21:13.540 -06:00 [INF] Received HTTP response headers after 1444.9864ms - 200
+2024-07-09 18:21:13.541 -06:00 [INF] End processing HTTP request after 1453.6186ms - 200
+2024-07-09 18:21:13.559 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:21:13.560 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:21:14.133 -06:00 [INF] Received HTTP response headers after 573.0529ms - 200
+2024-07-09 18:21:14.133 -06:00 [INF] End processing HTTP request after 573.6279ms - 200
+2024-07-09 18:21:14.167 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:21:14.167 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:21:14.315 -06:00 [INF] Received HTTP response headers after 147.879ms - 200
+2024-07-09 18:21:14.315 -06:00 [INF] End processing HTTP request after 148.4832ms - 200
+2024-07-09 18:21:14.471 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:21:14.471 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:21:14.628 -06:00 [INF] Received HTTP response headers after 157.0377ms - 200
+2024-07-09 18:21:14.629 -06:00 [INF] End processing HTTP request after 157.5421ms - 200
+2024-07-09 18:21:14.629 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:21:14.629 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:21:14.793 -06:00 [INF] Received HTTP response headers after 163.8138ms - 200
+2024-07-09 18:21:14.794 -06:00 [INF] End processing HTTP request after 164.2873ms - 200
+2024-07-09 18:21:14.828 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:21:14.828 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:21:14.967 -06:00 [INF] Received HTTP response headers after 138.0827ms - 200
+2024-07-09 18:21:14.967 -06:00 [INF] End processing HTTP request after 138.6496ms - 200
+2024-07-09 18:21:14.967 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:21:14.967 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:21:15.109 -06:00 [INF] Received HTTP response headers after 141.9841ms - 200
+2024-07-09 18:21:15.109 -06:00 [INF] End processing HTTP request after 142.3121ms - 200
+2024-07-09 18:21:15.146 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 18:21:15.146 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 18:21:15.216 -06:00 [INF] Received HTTP response headers after 69.6103ms - 200
+2024-07-09 18:21:15.216 -06:00 [INF] End processing HTTP request after 69.925ms - 200
+2024-07-09 18:22:32.806 -06:00 [INF] Registered 2 endpoints in 3,277 milliseconds.
+2024-07-09 18:22:33.407 -06:00 [INF] No validators found in the system!
+2024-07-09 18:22:35.421 -06:00 [INF] Executed DbCommand (82ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 18:22:35.800 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 18:22:35.800 -06:00 [INF] Hosting environment: Development
+2024-07-09 18:22:35.801 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 18:22:35.932 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 18:22:36.552 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 18:22:36.566 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 656.3383ms
+2024-07-09 18:22:37.630 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 1077.9745ms
+2024-07-09 18:22:37.632 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 18:22:37.641 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 18:22:37.645 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 11.9914ms
+2024-07-09 18:22:37.708 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 67.771ms
+2024-07-09 18:22:37.899 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 18:22:37.935 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 18:22:38.693 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 793.4041ms
+2024-07-09 18:22:41.191 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/transit - application/json 227
+2024-07-09 18:22:41.193 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 18:22:41.199 -06:00 [INF] Executing endpoint 'HTTP: GET /transit'
+2024-07-09 18:22:41.287 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 18:22:41.289 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 18:22:41.557 -06:00 [INF] Received HTTP response headers after 264.5473ms - 200
+2024-07-09 18:22:41.558 -06:00 [INF] End processing HTTP request after 273.4654ms - 200
+2024-07-09 18:22:41.578 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:22:41.578 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:22:42.092 -06:00 [INF] Received HTTP response headers after 513.52ms - 200
+2024-07-09 18:22:42.092 -06:00 [INF] End processing HTTP request after 513.974ms - 200
+2024-07-09 18:22:42.119 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:22:42.119 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:22:42.264 -06:00 [INF] Received HTTP response headers after 145.0286ms - 200
+2024-07-09 18:22:42.265 -06:00 [INF] End processing HTTP request after 145.5305ms - 200
+2024-07-09 18:22:42.422 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:22:42.422 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:22:42.556 -06:00 [INF] Received HTTP response headers after 134.2701ms - 200
+2024-07-09 18:22:42.556 -06:00 [INF] End processing HTTP request after 134.7549ms - 200
+2024-07-09 18:22:42.557 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:22:42.557 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:22:42.691 -06:00 [INF] Received HTTP response headers after 133.8004ms - 200
+2024-07-09 18:22:42.692 -06:00 [INF] End processing HTTP request after 134.5728ms - 200
+2024-07-09 18:22:42.746 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:22:42.746 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:22:42.876 -06:00 [INF] Received HTTP response headers after 130.522ms - 200
+2024-07-09 18:22:42.877 -06:00 [INF] End processing HTTP request after 131.067ms - 200
+2024-07-09 18:22:42.877 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:22:42.877 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:22:43.008 -06:00 [INF] Received HTTP response headers after 130.8613ms - 200
+2024-07-09 18:22:43.008 -06:00 [INF] End processing HTTP request after 131.211ms - 200
+2024-07-09 18:22:43.050 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 18:22:43.050 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 18:22:43.121 -06:00 [INF] Received HTTP response headers after 70.4785ms - 200
+2024-07-09 18:22:43.121 -06:00 [INF] End processing HTTP request after 70.986ms - 200
+2024-07-09 18:24:56.190 -06:00 [INF] Executed endpoint 'HTTP: GET /transit'
+2024-07-09 18:24:56.219 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/transit - 200 null application/json 135026.2214ms
+2024-07-09 18:24:56.399 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 18:24:56.620 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 225.0102ms
+2024-07-09 18:24:56.719 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 18:24:56.725 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 18:24:56.727 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 8.9225ms
+2024-07-09 18:24:56.978 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 252.488ms
+2024-07-09 18:24:57.152 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 18:24:57.210 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 59.2034ms
+2024-07-09 18:25:01.589 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/transit - application/json 227
+2024-07-09 18:25:01.590 -06:00 [INF] Executing endpoint 'HTTP: GET /transit'
+2024-07-09 18:25:01.597 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 18:25:01.598 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 18:25:01.808 -06:00 [INF] Received HTTP response headers after 210.6602ms - 200
+2024-07-09 18:25:01.808 -06:00 [INF] End processing HTTP request after 211.1532ms - 200
+2024-07-09 18:25:01.814 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:25:01.814 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:25:02.291 -06:00 [INF] Received HTTP response headers after 477.2153ms - 200
+2024-07-09 18:25:02.292 -06:00 [INF] End processing HTTP request after 477.644ms - 200
+2024-07-09 18:25:02.299 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:25:02.299 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:25:02.438 -06:00 [INF] Received HTTP response headers after 138.5962ms - 200
+2024-07-09 18:25:02.438 -06:00 [INF] End processing HTTP request after 139.0182ms - 200
+2024-07-09 18:25:02.541 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:25:02.541 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:25:02.678 -06:00 [INF] Received HTTP response headers after 136.6328ms - 200
+2024-07-09 18:25:02.678 -06:00 [INF] End processing HTTP request after 137.2321ms - 200
+2024-07-09 18:25:02.678 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:25:02.679 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:25:02.818 -06:00 [INF] Received HTTP response headers after 138.9792ms - 200
+2024-07-09 18:25:02.819 -06:00 [INF] End processing HTTP request after 140.2565ms - 200
+2024-07-09 18:25:02.860 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:25:02.860 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:25:02.998 -06:00 [INF] Received HTTP response headers after 137.9368ms - 200
+2024-07-09 18:25:02.998 -06:00 [INF] End processing HTTP request after 138.3565ms - 200
+2024-07-09 18:25:02.999 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:25:02.999 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:25:03.140 -06:00 [INF] Received HTTP response headers after 140.8939ms - 200
+2024-07-09 18:25:03.140 -06:00 [INF] End processing HTTP request after 141.2556ms - 200
+2024-07-09 18:25:03.163 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 18:25:03.163 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 18:25:03.241 -06:00 [INF] Received HTTP response headers after 77.825ms - 200
+2024-07-09 18:25:03.242 -06:00 [INF] End processing HTTP request after 78.5056ms - 200
+2024-07-09 18:26:19.679 -06:00 [INF] Executed endpoint 'HTTP: GET /transit'
+2024-07-09 18:26:19.682 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/transit - 200 null application/json 78092.0987ms
+2024-07-09 18:27:37.430 -06:00 [INF] Registered 2 endpoints in 5,057 milliseconds.
+2024-07-09 18:27:37.862 -06:00 [INF] No validators found in the system!
+2024-07-09 18:27:39.997 -06:00 [INF] Executed DbCommand (113ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 18:27:40.479 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 18:27:40.479 -06:00 [INF] Hosting environment: Development
+2024-07-09 18:27:40.481 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 18:27:40.631 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 18:27:45.835 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 18:27:45.844 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 5238.0314ms
+2024-07-09 18:27:46.891 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 1056.3205ms
+2024-07-09 18:27:47.219 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 18:27:47.231 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 18:27:47.237 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 16.6156ms
+2024-07-09 18:27:47.465 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 240.6431ms
+2024-07-09 18:27:47.655 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 18:27:47.744 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 18:27:49.469 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 1814.3441ms
+2024-07-09 18:27:54.442 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/transit - application/json 227
+2024-07-09 18:27:54.445 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 18:27:54.453 -06:00 [INF] Executing endpoint 'HTTP: GET /transit'
+2024-07-09 18:27:54.567 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 18:27:54.570 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 18:27:54.867 -06:00 [INF] Received HTTP response headers after 292.235ms - 200
+2024-07-09 18:27:54.869 -06:00 [INF] End processing HTTP request after 305.5939ms - 200
+2024-07-09 18:27:54.903 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:27:54.904 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:27:55.376 -06:00 [INF] Received HTTP response headers after 471.5471ms - 200
+2024-07-09 18:27:55.377 -06:00 [INF] End processing HTTP request after 473.6003ms - 200
+2024-07-09 18:27:55.430 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:27:55.430 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:27:55.582 -06:00 [INF] Received HTTP response headers after 151.3631ms - 200
+2024-07-09 18:27:55.582 -06:00 [INF] End processing HTTP request after 152.023ms - 200
+2024-07-09 18:27:55.851 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:27:55.851 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:27:55.990 -06:00 [INF] Received HTTP response headers after 138.5184ms - 200
+2024-07-09 18:27:55.990 -06:00 [INF] End processing HTTP request after 139.1609ms - 200
+2024-07-09 18:27:55.991 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:27:55.991 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:27:56.130 -06:00 [INF] Received HTTP response headers after 138.557ms - 200
+2024-07-09 18:27:56.130 -06:00 [INF] End processing HTTP request after 139.3017ms - 200
+2024-07-09 18:27:56.180 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:27:56.180 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 18:27:56.318 -06:00 [INF] Received HTTP response headers after 137.6741ms - 200
+2024-07-09 18:27:56.318 -06:00 [INF] End processing HTTP request after 138.3242ms - 200
+2024-07-09 18:27:56.319 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:27:56.320 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 18:27:56.456 -06:00 [INF] Received HTTP response headers after 135.4202ms - 200
+2024-07-09 18:27:56.456 -06:00 [INF] End processing HTTP request after 137.1824ms - 200
+2024-07-09 18:27:56.505 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 18:27:56.505 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 18:27:56.634 -06:00 [INF] Received HTTP response headers after 128.5793ms - 200
+2024-07-09 18:27:56.634 -06:00 [INF] End processing HTTP request after 129.0454ms - 200
+2024-07-09 19:12:42.511 -06:00 [INF] Registered 2 endpoints in 1,673 milliseconds.
+2024-07-09 19:12:42.836 -06:00 [INF] No validators found in the system!
+2024-07-09 19:12:44.321 -06:00 [INF] Executed DbCommand (64ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT COUNT(*) FROM "sqlite_master" WHERE "type" = 'table' AND "rootpage" IS NOT NULL;
+2024-07-09 19:12:44.591 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-09 19:12:44.591 -06:00 [INF] Hosting environment: Development
+2024-07-09 19:12:44.591 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-09 19:12:44.666 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-09 19:12:45.120 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 19:12:45.130 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 466.9538ms
+2024-07-09 19:12:45.584 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 463.1942ms
+2024-07-09 19:12:45.650 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 19:12:45.654 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 19:12:45.663 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 12.2639ms
+2024-07-09 19:12:45.736 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 81.7845ms
+2024-07-09 19:12:45.893 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 19:12:45.915 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-09 19:12:49.314 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 3421.2658ms
+2024-07-09 19:12:54.880 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/transit - application/json 227
+2024-07-09 19:12:54.882 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-09 19:12:54.886 -06:00 [INF] Executing endpoint 'HTTP: GET /transit'
+2024-07-09 19:12:54.989 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 19:12:54.991 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 19:12:55.291 -06:00 [INF] Received HTTP response headers after 297.2856ms - 200
+2024-07-09 19:12:55.292 -06:00 [INF] End processing HTTP request after 306.1836ms - 200
+2024-07-09 19:12:55.315 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:12:55.315 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:12:55.774 -06:00 [INF] Received HTTP response headers after 458.8357ms - 200
+2024-07-09 19:12:55.775 -06:00 [INF] End processing HTTP request after 459.4046ms - 200
+2024-07-09 19:12:55.814 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:12:55.814 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:12:55.952 -06:00 [INF] Received HTTP response headers after 137.5076ms - 200
+2024-07-09 19:12:55.952 -06:00 [INF] End processing HTTP request after 138.2198ms - 200
+2024-07-09 19:12:56.219 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:12:56.219 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:12:56.356 -06:00 [INF] Received HTTP response headers after 136.797ms - 200
+2024-07-09 19:12:56.358 -06:00 [INF] End processing HTTP request after 137.4951ms - 200
+2024-07-09 19:12:56.359 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:12:56.360 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:12:56.497 -06:00 [INF] Received HTTP response headers after 137.7171ms - 200
+2024-07-09 19:12:56.498 -06:00 [INF] End processing HTTP request after 138.4203ms - 200
+2024-07-09 19:12:56.569 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:12:56.569 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:12:56.702 -06:00 [INF] Received HTTP response headers after 132.2324ms - 200
+2024-07-09 19:12:56.702 -06:00 [INF] End processing HTTP request after 132.87ms - 200
+2024-07-09 19:12:56.703 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:12:56.704 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:12:56.844 -06:00 [INF] Received HTTP response headers after 140.5769ms - 200
+2024-07-09 19:12:56.845 -06:00 [INF] End processing HTTP request after 142.0125ms - 200
+2024-07-09 19:12:56.947 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 19:12:56.947 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 19:12:57.028 -06:00 [INF] Received HTTP response headers after 80.4235ms - 200
+2024-07-09 19:12:57.030 -06:00 [INF] End processing HTTP request after 83.1317ms - 200
+2024-07-09 19:17:17.464 -06:00 [INF] Executed endpoint 'HTTP: GET /transit'
+2024-07-09 19:17:17.509 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/transit - 200 null application/json 262623.878ms
+2024-07-09 19:17:17.536 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-09 19:17:17.862 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 341.533ms
+2024-07-09 19:17:18.021 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-09 19:17:18.023 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-09 19:17:18.045 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 6.0544ms
+2024-07-09 19:17:18.601 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 578.2443ms
+2024-07-09 19:17:19.158 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-09 19:17:19.180 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 24.3086ms
+2024-07-09 19:17:35.162 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/transit - application/json 227
+2024-07-09 19:17:35.171 -06:00 [INF] Executing endpoint 'HTTP: GET /transit'
+2024-07-09 19:17:35.235 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 19:17:35.235 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Round%20Rock,%20Texas
+2024-07-09 19:17:35.511 -06:00 [INF] Received HTTP response headers after 274.5032ms - 200
+2024-07-09 19:17:35.512 -06:00 [INF] End processing HTTP request after 278.2224ms - 200
+2024-07-09 19:17:35.572 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:17:35.573 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:17:36.267 -06:00 [INF] Received HTTP response headers after 694.4696ms - 200
+2024-07-09 19:17:36.272 -06:00 [INF] End processing HTTP request after 695.8606ms - 200
+2024-07-09 19:17:36.297 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:17:36.298 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:17:36.449 -06:00 [INF] Received HTTP response headers after 151.0075ms - 200
+2024-07-09 19:17:36.449 -06:00 [INF] End processing HTTP request after 151.6409ms - 200
+2024-07-09 19:17:36.526 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:17:36.526 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:17:36.673 -06:00 [INF] Received HTTP response headers after 146.2488ms - 200
+2024-07-09 19:17:36.679 -06:00 [INF] End processing HTTP request after 152.5459ms - 200
+2024-07-09 19:17:36.680 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:17:36.680 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:17:36.818 -06:00 [INF] Received HTTP response headers after 137.3091ms - 200
+2024-07-09 19:17:36.818 -06:00 [INF] End processing HTTP request after 138.6423ms - 200
+2024-07-09 19:17:36.839 -06:00 [INF] Start processing HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:17:36.839 -06:00 [INF] Sending HTTP request GET https://timeapi.io/api/TimeZone/coordinate?latitude=30.508255&longitude=-97.678894
+2024-07-09 19:17:36.979 -06:00 [INF] Received HTTP response headers after 139.3307ms - 200
+2024-07-09 19:17:36.979 -06:00 [INF] End processing HTTP request after 140.2647ms - 200
+2024-07-09 19:17:36.980 -06:00 [INF] Start processing HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:17:36.980 -06:00 [INF] Sending HTTP request POST https://timeapi.io/api/Conversion/ConvertTimeZone
+2024-07-09 19:17:37.114 -06:00 [INF] Received HTTP response headers after 133.6646ms - 200
+2024-07-09 19:17:37.114 -06:00 [INF] End processing HTTP request after 134.0334ms - 200
+2024-07-09 19:17:37.161 -06:00 [INF] Start processing HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 19:17:37.161 -06:00 [INF] Sending HTTP request GET https://maps.googleapis.com/maps/api/geocode/json?key=AIzaSyDm6gyGsA6lx1WKPQzmql4TbEB44gXvggw&address=Denver,%20Colorado
+2024-07-09 19:17:37.235 -06:00 [INF] Received HTTP response headers after 74.146ms - 200
+2024-07-09 19:17:37.236 -06:00 [INF] End processing HTTP request after 75.545ms - 200

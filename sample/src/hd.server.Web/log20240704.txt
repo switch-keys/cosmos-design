@@ -1,0 +1,38 @@
+2024-07-04 12:57:51.995 -06:00 [INF] Registered 1 endpoints in 1,944 milliseconds.
+2024-07-04 12:57:52.741 -06:00 [INF] No validators found in the system!
+2024-07-04 12:57:54.823 -06:00 [INF] Executed DbCommand (36ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+PRAGMA journal_mode = 'wal';
+2024-07-04 12:57:55.260 -06:00 [INF] Application started. Press Ctrl+C to shut down.
+2024-07-04 12:57:55.260 -06:00 [INF] Hosting environment: Development
+2024-07-04 12:57:55.260 -06:00 [INF] Content root path: C:\Users\showe\source\repos\hd.server\src\hd.server.Web
+2024-07-04 12:57:55.333 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger - null null
+2024-07-04 12:57:58.720 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.html - null null
+2024-07-04 12:57:58.740 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger - 302 null null 3405.0948ms
+2024-07-04 12:57:59.084 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.html - 200 null text/html; charset=utf-8 364.7346ms
+2024-07-04 12:57:59.105 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/index.css - null null
+2024-07-04 12:57:59.109 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui.css - null null
+2024-07-04 12:57:59.109 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui-bundle.js - null null
+2024-07-04 12:57:59.114 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - null null
+2024-07-04 12:57:59.115 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui-standalone-preset.js - null null
+2024-07-04 12:57:59.125 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/_vs/browserLink - null null
+2024-07-04 12:57:59.135 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_framework/aspnetcore-browser-refresh.js - 200 13764 application/javascript; charset=utf-8 19.7398ms
+2024-07-04 12:57:59.161 -06:00 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2024-07-04 12:57:59.161 -06:00 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2024-07-04 12:57:59.161 -06:00 [INF] Sending file. Request path: '/index.css'. Physical path: 'N/A'
+2024-07-04 12:57:59.162 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/index.css - 200 218 text/css 57.4001ms
+2024-07-04 12:57:59.169 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui.css - 200 151213 text/css 64.503ms
+2024-07-04 12:57:59.173 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui-standalone-preset.js - 200 230642 text/javascript 57.6278ms
+2024-07-04 12:57:59.197 -06:00 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2024-07-04 12:57:59.240 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/swagger-ui-bundle.js - 200 1385018 text/javascript 135.0799ms
+2024-07-04 12:57:59.363 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/_vs/browserLink - 200 null text/javascript; charset=UTF-8 239.95ms
+2024-07-04 12:57:59.778 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - null null
+2024-07-04 12:57:59.819 -06:00 [INF] Request starting HTTP/1.1 GET http://localhost:57678/swagger/favicon-32x32.png - null null
+2024-07-04 12:57:59.824 -06:00 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2024-07-04 12:57:59.827 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/favicon-32x32.png - 200 628 image/png 7.3345ms
+2024-07-04 12:57:59.887 -06:00 [INF] No action descriptors found. This may indicate an incorrectly configured application or missing application parts. To learn more, visit https://aka.ms/aspnet/mvc/app-parts
+2024-07-04 12:58:00.766 -06:00 [INF] Request finished HTTP/1.1 GET http://localhost:57678/swagger/v1/swagger.json - 200 null application/json; charset=utf-8 988.1124ms
+2024-07-04 13:00:02.414 -06:00 [INF] Request starting HTTP/1.1 POST http://localhost:57678/human - multipart/form-data; boundary=--------------------------598881305934224298661340 973
+2024-07-04 13:00:02.415 -06:00 [WRN] Failed to determine the https port for redirect.
+2024-07-04 13:00:02.419 -06:00 [INF] Executing endpoint '415 HTTP Unsupported Media Type'
+2024-07-04 13:00:02.419 -06:00 [INF] Executed endpoint '415 HTTP Unsupported Media Type'
+2024-07-04 13:00:02.420 -06:00 [INF] Request finished HTTP/1.1 POST http://localhost:57678/human - 415 null null 6.9257ms
